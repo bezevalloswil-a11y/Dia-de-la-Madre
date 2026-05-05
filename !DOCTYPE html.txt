@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Imagen y Música</title>
+</head>
+<body>
+    <h1>Disfruta la imagen y la música</h1>
+    <img src="https://drive.google.com/file/d/1AulGzBcmWumYtqFsVB0bAdwDYzDlJPmn/view?usp=sharing" alt="Imagen" style="width:100%; height:auto;">
+    <audio controls>
+        <source src="https://drive.google.com/file/d/14ZIVIvU3eUgEi_RfsVSELkLmbvRZL0EX/view?usp=sharing" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+</body>
+</html>
